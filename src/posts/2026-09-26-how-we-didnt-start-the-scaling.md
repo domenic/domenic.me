@@ -68,7 +68,7 @@ I spent the next few days in a frenzy, remote-controlling my Claude session from
 
 And so I present: ["We Didn't Start the Scaling"](/we-didnt-start-the-scaling/), an interactive album mini-site with six main tracks. We've got pop-punk, piano rock, K-pop, eurodance, anisong, and indie folk, each with its own original music video. The videos are all drawn live in the browser, and the page re-themes itself per video, [CSS Zen Garden](https://en.wikipedia.org/wiki/CSS_Zen_Garden)-style. Plus, we threw in eight more genres of bonus tracks, which I couldn't bear to leave on the cutting room floor.
 
-Or, if you prefer the comforting embrace of the mega-aggregators instead of indie .me domains, [Claude uploaded everything to YouTube](https://youtube.com/playlist?list=PLVlkoGh161h0&si=X_93bYMFC1xjq40n).
+Or, if you prefer the comforting embrace of the mega-aggregators instead of indie .me domains, Claude uploaded everything to [YouTube](https://youtube.com/playlist?list=PLVlkoGh161h0&si=X_93bYMFC1xjq40n), [Spotify](https://open.spotify.com/album/2rnAmto54sqZsuDzqcA3ZM), [Apple Music](https://music.apple.com/us/album/we-didnt-start-the-scaling/6831584153), and most other platforms.
 
 Please enjoy! And if you think it's good, tell your friends. I'm pretty proud of this one, and would love for it to be shared widely.
 
